@@ -1,0 +1,5 @@
+name: astrbot_plugin_monitor_snapshot
+display_name: 服务器状态快照
+desc: 通过 status 指令发送监控网页的实时截图。
+version: v1.0.0
+author: ChiyukiRuon

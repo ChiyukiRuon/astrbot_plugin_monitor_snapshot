@@ -1,0 +1,32 @@
+{
+    "page_url": {
+        "description": "监控页面地址",
+        "type": "string",
+        "default": "",
+        "hint": "填写 Browserless 容器可以访问的完整 HTTP 或 HTTPS 地址，可包含查询参数。"
+    },
+    "screenshot_size": {
+        "description": "截图大小",
+        "type": "string",
+        "default": "",
+        "hint": "留空按网页内容截取整页，或填写宽x高（例如 1280x720）截取指定大小的可见区域。"
+    },
+    "ready_selector": {
+        "description": "图表就绪元素（可选）",
+        "type": "string",
+        "default": "",
+        "hint": "填写数据渲染完成后才可见的元素的 CSS 选择器。最多等待 15 秒。"
+    },
+    "cache_minutes": {
+        "description": "截图缓存时间（分钟）",
+        "type": "int",
+        "default": 5,
+        "hint": "有效期内重复发送 status 会复用上次成功的截图。设为 0 时每次重新截图。"
+    },
+    "delay_ms": {
+        "description": "页面加载后的等待时间（毫秒）",
+        "type": "int",
+        "default": 1500,
+        "hint": "范围 0 至 10000。先等待指定时长，再检查图表就绪元素。"
+    }
+}
